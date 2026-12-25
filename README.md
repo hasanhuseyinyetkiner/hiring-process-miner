@@ -1,6 +1,11 @@
+<p align="center"><img src="docs/assets/logo.png" width="240" alt="Hiring Process Miner logo"></p>
+
 # Hiring Process Miner
 
 A local application for exploring event logs as process maps, transition delays and case variants. It is designed for hiring workflows, with synthetic data for demonstration; it does not establish why a delay occurred or recommend hiring decisions.
+
+[![CI](https://github.com/hasanhuseyinyetkiner/hiring-process-miner/actions/workflows/ci.yml/badge.svg)](https://github.com/hasanhuseyinyetkiner/hiring-process-miner/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/process-map-dark.png">
